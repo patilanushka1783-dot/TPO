@@ -1,0 +1,26 @@
+class Car:
+    def __init__(self, name, brand, color, year):
+        self.name = name
+        self.brand = brand
+        self.color = color
+        self.year = year
+
+    def display(self):
+        print("Car Name:", self.name)
+        print("Brand:", self.brand)
+        print("Color:", self.color)
+        print("Year:", self.year)
+
+        if self.year < 2000:
+            print(self.name, "should go in scrap.")
+
+        print()
+
+
+car1 = Car("Swift", "Maruti", "Red", 2018)
+car2 = Car("Honda City", "Honda", "White", 1998)
+car3 = Car("Creta", "Hyundai", "Black", 2022)
+
+car1.display()
+car2.display()
+car3.display()

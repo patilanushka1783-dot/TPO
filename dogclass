@@ -1,0 +1,22 @@
+class Dog:
+    def __init__(self, name, breed):
+        self.name = name
+        self.breed = breed
+
+    def display(self):
+        print("Name:", self.name)
+        print("Breed:", self.breed)
+        print()
+
+
+dog1 = Dog("Tommy", "Labrador")
+dog2 = Dog("Bruno", "German Shepherd")
+dog3 = Dog("Rocky", "Pug")
+dog4 = Dog("Max", "Golden Retriever")
+dog5 = Dog("Charlie", "Beagle")
+
+dog1.display()
+dog2.display()
+dog3.display()
+dog4.display()
+dog5.display()
