@@ -55,7 +55,7 @@ print("Area of circle:", round(c.calc_area(), 2))
 print("Perimeter of circle:", round(c.calc_peri(), 2))'''
 
 
-#new calculation program
+'''#new calculation program
 
 class Animal:
     def getname():
@@ -78,4 +78,20 @@ name="Rohan"
 legs=4
 d1=Dog(name,legs)
 print("name of dog is: ",d1.getName())
-print("number of legs of dog: ",d1.nooflegs())
+print("number of legs of dog: ",d1.nooflegs())'''
+
+#use of super keyword
+
+class Company:
+    def get_company_name(self):
+        print("in parent class company")
+        return "google"
+
+class Employee(Company):
+    def info(self):
+        c_name=super().get_company_name()
+        print("join works at", c_name)
+
+emp=Employee()
+emp.info()
+#emp.get_company_name()
