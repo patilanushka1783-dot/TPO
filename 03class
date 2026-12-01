@@ -1,4 +1,4 @@
-class Calculator:
+'''class Calculator:
 
     def __init__(self, a, b):
         self.a = a
@@ -28,4 +28,54 @@ c1 = Calculator(num1, num2)
 print("Addition:", c1.add())
 print("Subtraction:", c1.subtract())
 print("Multiplication:", c1.multiply())
-print("Division:", c1.divide())
+print("Division:", c1.divide())'''
+
+'''import math
+
+class Shape:  # Parent class
+    def calc_area(self):
+        pass
+
+    def calc_peri(self):
+        pass
+
+class Circle(Shape):  # Child class
+    def __init__(self, r):
+        self.r = r
+
+    def calc_area(self):
+        return math.pi * self.r * self.r
+
+    def calc_peri(self):
+        return 2 * math.pi * self.r
+
+
+c = Circle(5)
+print("Area of circle:", round(c.calc_area(), 2))
+print("Perimeter of circle:", round(c.calc_peri(), 2))'''
+
+
+#new calculation program
+
+class Animal:
+    def getname():
+        pass
+    def nooflegs():
+        pass
+
+class Dog(Animal):
+    def __init__(self,name,legs):
+        self.name= name
+        self.legs=legs
+
+    def getName(self):
+        return self.name
+
+    def nooflegs(self):
+        return self.legs
+
+name="Rohan"
+legs=4
+d1=Dog(name,legs)
+print("name of dog is: ",d1.getName())
+print("number of legs of dog: ",d1.nooflegs())
